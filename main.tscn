@@ -949,6 +949,15 @@ position = Vector2(46, -2209)
 [node name="trap27" parent="traps" unique_id=184956560 instance=ExtResource("9_5h7te")]
 position = Vector2(-24, -2209)
 
+[node name="trap28" parent="traps" unique_id=1664025270 instance=ExtResource("9_5h7te")]
+position = Vector2(2262, -2401)
+
+[node name="trap29" parent="traps" unique_id=1868768931 instance=ExtResource("9_5h7te")]
+position = Vector2(2408, -2401)
+
+[node name="trap30" parent="traps" unique_id=1421056195 instance=ExtResource("9_5h7te")]
+position = Vector2(2555, -2401)
+
 [node name="TileMap" type="TileMap" parent="." unique_id=170678658]
 texture_filter = 1
 position = Vector2(-29, 0)
